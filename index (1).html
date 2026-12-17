@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramzan Hussain – AI Automation Engineer & Python Developer</title>
+<meta name="description" content="Portfolio of Ramzan Hussain, an AI automation engineer and Python developer in Lahore, Pakistan, working with n8n, Make.com, LLMs, web scraping and machine learning.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --ink:#15212c; --muted:#53626f; --line:#d5dde4;
+  --accent:#0b6e78; --accent-ink:#ffffff; --tint:#e3f0f1; --warm:#b4620f;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+}
+:root{color-scheme:light dark}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1820; --surface:#15232d; --ink:#e8eef2; --muted:#9db0bd; --line:#27394640;
+    --line:#2a3b47; --accent:#4fc3cf; --accent-ink:#06242a; --tint:#173540; --warm:#f0b25a;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1820; --surface:#15232d; --ink:#e8eef2; --muted:#9db0bd; --line:#2a3b47;
+  --accent:#4fc3cf; --accent-ink:#06242a; --tint:#173540; --warm:#f0b25a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1.0625rem}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:.6rem}
+section{padding:4.5rem 0;border-top:1px solid var(--line)}
+.lede{color:var(--muted);max-width:62ch;margin-bottom:2rem}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:60px;flex-wrap:wrap;padding:.4rem 0}
+.brand{font-family:var(--head);font-weight:800;font-size:1.2rem;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:1.1rem;list-style:none;flex-wrap:wrap}
+nav ul a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
+nav ul a:hover{color:var(--accent)}
+.theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.3rem .8rem;font:inherit;font-size:.85rem;cursor:pointer}
+
+/* hero */
+.hero{padding:5rem 0 4rem;border-top:0}
+.hero h1{font-size:clamp(2.6rem,8vw,5rem);font-weight:800;max-width:14ch}
+.hero .role{font-size:1.2rem;color:var(--muted);margin:1.2rem 0 2rem;max-width:56ch}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.btn:hover{filter:brightness(1.08)}
+
+/* three work areas */
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3.5rem}
+.area{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:1.5rem}
+.area .ico{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;background:var(--tint);font-size:1.6rem;margin-bottom:1rem}
+.area h3{font-size:1.35rem;margin-bottom:.4rem}
+.area p{color:var(--muted);font-size:.97rem}
+
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
+.facts{list-style:none;border-left:3px solid var(--accent);padding-left:1.2rem;display:grid;gap:.9rem}
+.facts b{display:block;font-size:.85rem;color:var(--muted);font-weight:500}
+
+/* skills */
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.4rem}
+.skillbox{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.5rem}
+.skillbox h3{font-size:1.35rem;margin-bottom:.4rem}
+.skillbox p{color:var(--muted);font-size:.97rem;margin-bottom:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none}
+.tags li{background:var(--tint);color:var(--ink);border-radius:6px;padding:.22rem .6rem;font-size:.88rem;font-weight:500}
+.skillbox.alt{border-top:4px solid var(--warm)}
+.skillbox.main{border-top:4px solid var(--accent)}
+
+/* academic */
+.acad{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.acad article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.3rem}
+.acad h3{font-size:1.15rem;margin-bottom:.4rem}
+.acad p{color:var(--muted);font-size:.96rem}
+.more{margin-top:1.4rem;color:var(--muted)}
+
+/* timeline: real sequence */
+.tl{list-style:none;border-left:3px solid var(--line);padding-left:1.6rem;display:grid;gap:1.8rem}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:calc(-1.6rem - 9px);top:.45rem;width:15px;height:15px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl h3{font-size:1.2rem}
+.tl .co{color:var(--accent);font-weight:600}
+.tl .when{color:var(--muted);font-size:.9rem}
+.tl p{margin-top:.3rem;max-width:68ch;color:var(--muted);font-size:.97rem}
+.edu{margin-top:2.5rem}
+.edu h3{margin-bottom:.4rem}
+
+/* resumes */
+.resumes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.rcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.6rem;display:flex;flex-direction:column;gap:.7rem}
+.rcard h3{font-size:1.3rem}
+.rcard p{color:var(--muted);font-size:.96rem;flex:1}
+.rcard .btns{margin-top:.4rem}
+
+/* contact */
+.contact ul{list-style:none;display:grid;gap:.8rem;max-width:520px}
+.contact li{display:flex;gap:.8rem;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:.7rem}
+.contact li span{min-width:96px;color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:1.8rem 0;color:var(--muted);font-size:.9rem}
+
+@media (max-width:720px){
+  .about{grid-template-columns:1fr}
+  .areas{grid-template-columns:1fr}
+  section{padding:3.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#home">Ramzan Hussain</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#academic">Academic work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#resumes">Resumes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme" id="themeBtn" type="button" aria-label="Switch light or dark theme">Theme</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap">
+    <h1>I automate work and collect data.</h1>
+    <p class="role">AI automation engineer and Python developer in Lahore, Pakistan. I connect APIs and language models into reliable workflows, and I build scrapers that turn public web pages into clean datasets.</p>
+    <div class="btns">
+      <a class="btn primary" href="#resumes">Get my resumes</a>
+      <a class="btn ghost" href="#contact">Contact me</a>
+    </div>
+    <div class="areas">
+      <div class="area"><div class="ico" aria-hidden="true">🔎</div><h3>Python Data Scraping</h3><p>Web scraping, data enrichment and clean, ready-to-use datasets.</p></div>
+      <div class="area"><div class="ico" aria-hidden="true">🧠</div><h3>AI</h3><p>AI development, LLMs, chatbots and voice AI.</p></div>
+      <div class="area"><div class="ico" aria-hidden="true">⚙️</div><h3>Automation</h3><p>n8n, Make.com, APIs and smart workflows.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p>I hold a Bachelor’s degree in Software Engineering and have about two years of hands-on experience in AI, automation and data work. I design workflows that replace repeated manual tasks with systems that are reliable, reviewable and well documented.</p>
+      <p style="margin-top:1rem">My work covers two main areas: AI automation with tools such as n8n and Make.com, and Python web scraping and data enrichment. I also have a machine learning background in NLP, speech, OCR and computer vision.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Based in</b>Lahore, Pakistan</li>
+      <li><b>Education</b>BS Software Engineering, University of Central Punjab (CGPA 3.52 / 4.0)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lede">The two areas I work in most, plus the machine learning base underneath them.</p>
+    <div class="skillgrid">
+      <div class="skillbox main">
+        <h3>AI automation</h3>
+        <p>Connecting apps and language models so routine work runs by itself, with checks, logs and human approval where it matters.</p>
+        <ul class="tags">
+          <li>n8n</li><li>Make.com</li><li>Webhooks</li><li>REST API integration</li><li>Google Apps Script</li>
+          <li>LLM data extraction</li><li>Prompt engineering</li><li>AI agents</li><li>Voice AI (Vapi)</li><li>Chatbots (Rasa)</li>
+          <li>OpenAI API</li><li>Airtable</li><li>ClickUp</li><li>Odoo</li><li>Slack</li><li>Twilio</li><li>Gmail / SMTP</li><li>Google Sheets</li>
+          <li>Input validation</li><li>Duplicate checks</li><li>Error logging</li><li>Approval steps</li>
+        </ul>
+      </div>
+      <div class="skillbox alt">
+        <h3>Python web scraping</h3>
+        <p>Collecting and enriching public data at scale, with restartable runs, deduplication and clean exports.</p>
+        <ul class="tags">
+          <li>Python</li><li>Playwright</li><li>Selenium</li><li>Apify</li><li>Beautiful Soup</li><li>Requests</li>
+          <li>asyncio</li><li>Parallel workers</li><li>Pandas</li><li>Data cleaning</li><li>Deduplication</li>
+          <li>Data enrichment</li><li>Lead research</li><li>CSV / JSON / Excel</li><li>MongoDB</li><li>SQLite</li><li>FastAPI</li>
+        </ul>
+      </div>
+      <div class="skillbox main">
+        <h3>AI and machine learning</h3>
+        <p>Training and using models for language, speech and images.</p>
+        <ul class="tags">
+          <li>NLP</li><li>Deep learning</li><li>Computer vision</li><li>LLMs</li><li>Speech-to-text (Whisper)</li>
+          <li>Speaker diarization</li><li>OCR (EasyOCR, PyTesseract)</li><li>YOLO</li><li>CNN</li><li>LSTM / GRU</li>
+          <li>PyTorch</li><li>TensorFlow</li><li>Hugging Face Transformers</li><li>OpenCV</li><li>Power BI</li><li>Git</li><li>Redis</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="academic">
+  <div class="wrap">
+    <h2>Academic and personal projects</h2>
+    <p class="lede">Hands-on machine learning work from my degree and training.</p>
+    <div class="acad">
+      <article>
+        <h3>Text detection and classification</h3>
+        <p>A text recognition pipeline using EasyOCR and a MobileNetV2 classifier to tell handwritten text from computerized text.</p>
+      </article>
+      <article>
+        <h3>Flash detection</h3>
+        <p>YOLOv11n trained on a custom dataset to find and mark flash regions in still images.</p>
+      </article>
+      <article>
+        <h3>Face and emotion recognition</h3>
+        <p>CNN-based models for identifying faces and classifying emotions.</p>
+      </article>
+      <article>
+        <h3>Intelligent AI chatbot</h3>
+        <p>A conversational chatbot built on a transformer-based model.</p>
+      </article>
+    </div>
+    <p class="more">Also: person, vehicle and object detection (YOLOv3, YOLOv8), character recognition (CNN), sentiment analysis (LSTM / GRU) and salary prediction (linear regression).</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lede">Most recent first.</p>
+    <ol class="tl">
+      <li>
+        <h3>AI Developer &amp; Automation Engineer</h3>
+        <div><span class="co">ProgrammX</span> <span class="when">· Aug 2025 – Dec 2026</span></div>
+        <p>Built AI-powered automations, chatbots and voice agents with n8n, Make.com, Python and LLM APIs, connecting more than 10 services. Also delivered Python scraping, data enrichment and speech and OCR pipelines.</p>
+      </li>
+      <li>
+        <h3>Data Scientist Trainee</h3>
+        <div><span class="co">Machine Learning 1 Limited</span> <span class="when">· Apr 2025 – Jun 2025 · Lahore</span></div>
+        <p>Applied Python, Pandas, NumPy, TensorFlow and PyTorch to build and evaluate machine learning, deep learning and NLP models.</p>
+      </li>
+      <li>
+        <h3>Data Scientist Internee</h3>
+        <div><span class="co">Digicon Valley</span> <span class="when">· Feb 2025 · Lahore</span></div>
+        <p>Created Power BI dashboards and collected data through web scraping for analytics.</p>
+      </li>
+      <li>
+        <h3>AI Trainee</h3>
+        <div><span class="co">Aug AI</span> <span class="when">· Dec 2024 · Lahore</span></div>
+        <p>Worked on virtual try-on applications with Hugging Face models and on text extraction from images with PyTesseract OCR.</p>
+      </li>
+      <li>
+        <h3>Software Quality Assurance</h3>
+        <div><span class="co">Tracking World (Pvt) Ltd</span> <span class="when">· Oct 2024 – Nov 2024</span></div>
+      </li>
+    </ol>
+    <div class="edu">
+      <h3>Education</h3>
+      <p>BS Software Engineering, University of Central Punjab, Lahore (2020 – 2024), CGPA 3.52 / 4.0.<br>Intermediate in Computer Science, Punjab Group of Colleges (2018 – 2020).</p>
+    </div>
+  </div>
+</section>
+
+<section id="resumes">
+  <div class="wrap">
+    <h2>Resumes</h2>
+    <p class="lede">Two versions of my resume. Pick the one that matches the role.</p>
+    <div class="resumes">
+      <div class="rcard">
+        <h3>AI Automation Engineer</h3>
+        <p>For roles in workflow automation, LLM agents, API integrations and Python scraping.</p>
+        <div class="btns">
+          <a class="btn primary" href="Ramzan_Hussain_AI_Automation_Engineer_Resume.pdf" download>Download PDF</a>
+          <a class="btn ghost" href="Ramzan_Hussain_AI_Automation_Engineer_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+        </div>
+      </div>
+      <div class="rcard">
+        <h3>AI / ML Engineer</h3>
+        <p>For roles in deep learning, NLP, speech, OCR and computer vision.</p>
+        <div class="btns">
+          <a class="btn primary" href="Ramzan_Hussain_AI_ML_Engineer_Resume.pdf" download>Download PDF</a>
+          <a class="btn ghost" href="Ramzan_Hussain_AI_ML_Engineer_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede">I’m open to new roles and projects. Email is the quickest way to reach me.</p>
+    <ul>
+      <li><span>Professional</span><a href="mailto:ramzanhussain.ai@gmail.com">ramzanhussain.ai@gmail.com</a></li>
+      <li><span>Personal</span><a href="mailto:muhammadramzanhussain021@gmail.com">muhammadramzanhussain021@gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://linkedin.com/in/ramzanrafiq" target="_blank" rel="noopener">linkedin.com/in/ramzanrafiq</a></li>
+      <li><span>GitHub</span><a href="https://github.com/Ramzanx0553" target="_blank" rel="noopener">Ramzanx0553</a> (professional), <a href="https://github.com/RAMZAN53" target="_blank" rel="noopener">RAMZAN53</a> (training)</li>
+      <li><span>Hugging Face</span><a href="https://huggingface.co/Ramzan0553" target="_blank" rel="noopener">Ramzan0553</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Ramzan Hussain. All rights reserved.</div>
+</footer>
+
+<script>
+(function(){
+  try{document.getElementById("yr").textContent=new Date().getFullYear();}catch(e){}
+  var root=document.documentElement, btn=document.getElementById("themeBtn");
+  btn.addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")==="dark" ||
+      (!root.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    root.setAttribute("data-theme",dark?"light":"dark");
+  });
+})();
+</script>
+</body>
+</html>
